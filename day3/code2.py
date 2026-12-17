@@ -6,5 +6,7 @@ def fun(num):
         print(f"{num} is even Number")
     else:
         print(f"{num} is odd Number")
+    return num
+
 num = int(input("Enter the Number: "))
 fun(num)
